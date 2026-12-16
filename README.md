@@ -13,7 +13,7 @@ open to someone early in their career? Which skills come up again and again? Tho
 now half the project.
 
 <!-- LIVE_STATS:START -->
-63 employer boards checked three times a day · 180 open jobs tracked right now · 243 jobs kept in total · requirements extracted on 200 of 200 kept postings (100%) · updated 2026-12-16
+63 employer boards checked three times a day · 177 open jobs tracked right now · 244 jobs kept in total · requirements extracted on 195 of 197 kept postings (99%) · updated 2026-12-16
 <!-- LIVE_STATS:END -->
 
 [Start here](docs/START_HERE.md) · [Live site](https://jobobservatory.dev) · [Reports](https://jobobservatory.dev/reports) ·
